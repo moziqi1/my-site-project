@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="数据采集与处理课程 - 莫梓祺的学习笔记">
+    <title>数据采集与处理 | 莫梓祺的学习站</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <a href="../index.html" class="logo">莫梓祺的学习站</a>
+            <nav class="nav-links">
+                <a href="../index.html#courses">返回课程列表</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Course Header -->
+    <section class="course-header">
+        <a href="../index.html" class="back-link">← 返回首页</a>
+        <div class="course-header-content">
+            <div class="course-header-icon">🕷️</div>
+            <h1>数据采集与处理</h1>
+            <p>掌握数据采集的核心技术与方法，获取高质量数据源，为数据分析奠定坚实基础</p>
+        </div>
+    </section>
+
+    <!-- Course Content -->
+    <section class="course-content">
+        <div class="container">
+            <!-- Course Info -->
+            <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;max-width:960px;margin:0 auto 40px;">
+                <div style="background:rgba(255,255,255,0.75);backdrop-filter:blur(10px);border-radius:12px;padding:20px;text-align:center;border:1px solid rgba(159,122,234,0.12);">
+                    <div style="font-size:24px;margin-bottom:8px;">📅</div>
+                    <div style="color:#718096;font-size:0.85rem;margin-bottom:4px;">开设学期</div>
+                    <div style="color:#1a365d;font-size:1.05rem;font-weight:600;">大一第二学期</div>
+                </div>
+                <div style="background:rgba(255,255,255,0.75);backdrop-filter:blur(10px);border-radius:12px;padding:20px;text-align:center;border:1px solid rgba(159,122,234,0.12);">
+                    <div style="font-size:24px;margin-bottom:8px;">⏱️</div>
+                    <div style="color:#718096;font-size:0.85rem;margin-bottom:4px;">课时</div>
+                    <div style="color:#1a365d;font-size:1.05rem;font-weight:600;">48 课时</div>
+                </div>
+                <div style="background:rgba(255,255,255,0.75);backdrop-filter:blur(10px);border-radius:12px;padding:20px;text-align:center;border:1px solid rgba(159,122,234,0.12);">
+                    <div style="font-size:24px;margin-bottom:8px;">🎯</div>
+                    <div style="color:#718096;font-size:0.85rem;margin-bottom:4px;">课程类型</div>
+                    <div style="color:#1a365d;font-size:1.05rem;font-weight:600;">专业核心课</div>
+                </div>
+                <div style="background:rgba(255,255,255,0.75);backdrop-filter:blur(10px);border-radius:12px;padding:20px;text-align:center;border:1px solid rgba(159,122,234,0.12);">
+                    <div style="font-size:24px;margin-bottom:8px;">🔧</div>
+                    <div style="color:#718096;font-size:0.85rem;margin-bottom:4px;">核心工具</div>
+                    <div style="color:#1a365d;font-size:1.05rem;font-weight:600;">Python / requests / Selenium</div>
+                </div>
+            </div>
+
+            <div class="section-title" style="text-align:center;margin-bottom:28px;">
+                <h2 style="font-size:2rem;background:linear-gradient(135deg,#2d3748,#1a365d,#4299e1,#9f7aea);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent;">📚 课程大纲</h2>
+                <p style="color:#718096;font-size:1rem;">共 8 章 · 理论 + 工具 + 实战</p>
+            </div>
+
+            <div class="chapter-list">
+                <!-- Chapter 1 -->
+                <div class="chapter-item">
+                    <div class="chapter-header">
+                        <div class="chapter-title">
+                            <span class="chapter-number">1</span>
+                            <span class="chapter-name">数据采集概述</span>
+                        </div>
+                        <span class="chapter-toggle">▼</span>
+                    </div>
+                    <div class="chapter-body">
+                        <div class="chapter-body-inner">
+                            <p>了解数据采集的定义、类型（公开数据、传感器数据、网络数据、API数据等）。认识数据采集的重要性与常见应用场景，以及数据采集的法律与伦理边界。</p>
+                            <ul class="chapter-list-items" style="color:#718096;font-size:0.95rem;padding-left:20px;line-height:1.8;margin-top:10px;">
+                                <li>常见数据源类型：网站数据、API数据、数据库数据、文件数据</li>
+                                <li>公开数据集资源：Kaggle、和鲸社区、国家数据平台</li>
+                                <li>数据采集的法律边界： robots.txt、版权法、个人信息保护法</li>
+                                <li>数据采集流程：需求分析 → 来源确定 → 方案设计 → 采集实施</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Chapter 2 -->
+                <div class="chapter-item">
+                    <div class="chapter-header">
+                        <div class="chapter-title">
+                            <span class="chapter-number">2</span>
+                            <span class="chapter-name">网络爬虫基础与HTTP协议</span>
+                        </div>
+                        <span class="chapter-toggle">▼</span>
+                    </div>
+                    <div class="chapter-body">
+                        <div class="chapter-body-inner">
+                            <p>学习网络爬虫的基本原理。深入理解HTTP协议（请求方法GET/POST、请求头、响应状态码）。掌握Python的requests库发送GET/POST请求，获取网页内容。</p>
+                            <ul class="chapter-list-items" style="color:#718096;font-size:0.95rem;padding-left:20px;line-height:1.8;margin-top:10px;">
+                                <li>HTTP协议：URL结构、请求方法、状态码（200/404/500）</li>
+                                <li>requests库：get()、post()、headers、params、timeout</li>
+                                <li>响应对象：status_code、text、content、json()</li>
+                                <li>Session对象：跨请求保持cookie</li>
+                                <li>实战：使用requests抓取天气数据或新闻标题</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Chapter 3 -->
+                <div class="chapter-item">
+                    <div class="chapter-header">
+                        <div class="chapter-title">
+                            <span class="chapter-number">3</span>
+                            <span class="chapter-name">HTML/CSS基础与网页解析</span>
+                        </div>
+                        <span class="chapter-toggle">▼</span>
+                    </div>
+                    <div class="chapter-body">
+                        <div class="chapter-body-inner">
+                            <p>学习看懂网页的HTML结构，理解CSS选择器的基本原理。掌握使用BeautifulSoup库解析HTML文档，精准定位和提取所需数据。</p>
+                            <ul class="chapter-list-items" style="color:#718096;font-size:0.95rem;padding-left:20px;line-height:1.8;margin-top:10px;">
+                                <li>HTML文档树结构：标签、属性、文本节点</li>
+                                <li>CSS选择器：标签选择器、类选择器（.class）、ID选择器（#id）</li>
+                                <li>BeautifulSoup：find()、find_all()、select()的用法</li>
+                                <li>获取标签属性：get()方法提取href、src等属性值</li>
+                                <li>实战：提取豆瓣电影Top250的标题、评分、评价人数</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Chapter 4 -->
+                <div class="chapter-item">
+                    <div class="chapter-header">
+                        <div class="chapter-title">
+                            <span class="chapter-number">4</span>
+                            <span class="chapter-name">XPath与正则表达式</span>
+                        </div>
+                        <span class="chapter-toggle">▼</span>
+                    </div>
+                    <div class="chapter-body">
+                        <div class="chapter-body-inner">
+                            <p>学习XPath路径语言实现精准数据提取，以及正则表达式处理复杂文本数据。两者结合可以应对各种复杂网页结构的数据提取需求。</p>
+                            <ul class="chapter-list-items" style="color:#718096;font-size:0.95rem;padding-left:20px;line-height:1.8;margin-top:10px;">
+                                <li>XPath基础：绝对路径、相对路径、谓语条件 [@attr='value']</li>
+                                <li>lxml库 + etree.parse() 解析HTML</li>
+                                <li>正则表达式：元字符（\d、\w、\s）、量词（* + ? {n}）</li>
+                                <li>re模块：findall()、search()、match()、sub()</li>
+                                <li>实战：提取网页中的手机号、邮箱、日期等结构化信息</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Chapter 5 -->
+                <div class="chapter-item">
+                    <div class="chapter-header">
+                        <div class="chapter-title">
+                            <span class="chapter-number">5</span>
+                            <span class="chapter-name">反爬机制与应对策略</span>
+                        </div>
+                        <span class="chapter-toggle">▼</span>
+                    </div>
+                    <div class="chapter-body">
+                        <div class="chapter-body-inner">
+                            <p>了解常见的网站反爬机制（IP封禁、验证码、User-Agent检测、请求频率限制等）及合法应对策略。培养在合法合规前提下完成数据采集的思维。</p>
+                            <ul class="chapter-list-items" style="color:#718096;font-size:0.95rem;padding-left:20px;line-height:1.8;margin-top:10px;">
+                                <li>常见反爬机制：IP限速、验证码（滑动/点选/文字）、请求头检测</li>
+                                <li>UA伪装：定期更换User-Agent模拟不同浏览器</li>
+                                <li>IP代理池：代理IP获取与验证</li>
+                                <li>请求频率控制：time.sleep() 随机延时</li>
+                                <li>实战：模拟浏览器登录获取微博数据（需Token授权）</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Chapter 6 -->
+                <div class="chapter-item">
+                    <div class="chapter-header">
+                        <div class="chapter-title">
+                            <span class="chapter-number">6</span>
+                            <span class="chapter-name">动态页面与Selenium</span>
+                        </div>
+                        <span class="chapter-toggle">▼</span>
+                    </div>
+                    <div class="chapter-body">
+                        <div class="chapter-body-inner">
+                            <p>学习如何采集动态渲染页面（JavaScript动态加载的内容）。掌握Selenium WebDriver的基本使用，包括元素定位、等待策略、模拟登录等操作。</p>
+                            <ul class="chapter-list-items" style="color:#718096;font-size:0.95rem;padding-left:20px;line-height:1.8;margin-top:10px;">
+                                <li>动态页面原理：Ajax请求、JavaScript渲染</li>
+                                <li>Selenium安装与ChromeDriver配置</li>
+                                <li>元素定位：find_element_by_xpath / by_css_selector</li>
+                                <li>显式等待 vs 隐式等待</li>
+                                <li>实战：爬取淘宝/京东商品搜索结果（商品标题、价格、销量）</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Chapter 7 -->
+                <div class="chapter-item">
+                    <div class="chapter-header">
+                        <div class="chapter-title">
+                            <span class="chapter-number">7</span>
+                            <span class="chapter-name">数据存储与管理</span>
+                        </div>
+                        <span class="chapter-toggle">▼</span>
+                    </div>
+                    <div class="chapter-body">
+                        <div class="chapter-body-inner">
+                            <p>学习将采集到的数据以结构化形式存储。包括：CSV文件写入（csv模块）、Excel文件操作（openpyxl）、JSON数据存储，以及MySQL数据库存储方案。</p>
+                            <ul class="chapter-list-items" style="color:#718096;font-size:0.95rem;padding-left:20px;line-height:1.8;margin-top:10px;">
+                                <li>CSV文件读写：DictWriter、pandas to_csv()</li>
+                                <li>Excel操作：openpyxl创建工作簿、写入数据、设置样式</li>
+                                <li>JSON数据处理：json.dump() / json.load()</li>
+                                <li>MySQL存储：pymysql库的CRUD操作</li>
+                                <li>实战：将爬取的豆瓣电影数据存储为CSV并导入MySQL</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Chapter 8 -->
+                <div class="chapter-item">
+                    <div class="chapter-header">
+                        <div class="chapter-title">
+                            <span class="chapter-number">8</span>
+                            <span class="chapter-name">综合实战：电商数据采集项目</span>
+                        </div>
+                        <span class="chapter-toggle">▼</span>
+                    </div>
+                    <div class="chapter-body">
+                        <div class="chapter-body-inner">
+                            <p>综合运用所学技术，完成一个完整的电商数据采集项目。包括：多页面商品数据抓取 → 数据清洗与去重 → 结构化存储 → 数据质量检查报告。</p>
+                            <ul class="chapter-list-items" style="color:#718096;font-size:0.95rem;padding-left:20px;line-height:1.8;margin-top:10px;">
+                                <li>项目架构：爬虫调度器 + 页面解析器 + 数据存储器</li>
+                                <li>异常处理与日志记录（logging模块）</li>
+                                <li>断点续传与增量采集机制</li>
+                                <li>数据去重：基于URL哈希或商品ID去重</li>
+                                <li>实战项目：京东/天猫商品数据批量采集与存储</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 莫梓祺 · 广东科学技术职业学院 · 商学院 · 商务数据分析与应用专业</p>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <!-- Floating decorative blobs -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const chapterItems = document.querySelectorAll('.chapter-item');
+            chapterItems.forEach(item => {
+                const header = item.querySelector('.chapter-header');
+                header.addEventListener('click', function() {
+                    chapterItems.forEach(otherItem => {
+                        if (otherItem !== item) {
+                            otherItem.classList.remove('active');
+                        }
+                    });
+                    item.classList.toggle('active');
+                });
+            });
+        });
+    </script>
+</body>
+</html>

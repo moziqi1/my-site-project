@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="供应链数据分析课程 - 莫梓祺的学习笔记">
+    <title>供应链数据分析 | 莫梓祺的学习站</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <a href="../index.html" class="logo">莫梓祺的学习站</a>
+            <nav class="nav-links">
+                <a href="../index.html#courses">返回课程列表</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Course Header -->
+    <section class="course-header">
+        <a href="../index.html" class="back-link">← 返回首页</a>
+        <div class="course-header-content">
+            <div class="course-header-icon">🔗</div>
+            <h1>供应链数据分析</h1>
+            <p>运用数据分析技术优化供应链管理，实现精益化、智能化供应链运营</p>
+        </div>
+    </section>
+
+    <!-- Course Content -->
+    <section class="course-content">
+        <div class="container">
+            <!-- Course Info -->
+            <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;max-width:960px;margin:0 auto 40px;">
+                <div style="background:rgba(255,255,255,0.75);backdrop-filter:blur(10px);border-radius:12px;padding:20px;text-align:center;border:1px solid rgba(159,122,234,0.12);">
+                    <div style="font-size:24px;margin-bottom:8px;">📅</div>
+                    <div style="color:#718096;font-size:0.85rem;margin-bottom:4px;">开设学期</div>
+                    <div style="color:#1a365d;font-size:1.05rem;font-weight:600;">大二第二学期</div>
+                </div>
+                <div style="background:rgba(255,255,255,0.75);backdrop-filter:blur(10px);border-radius:12px;padding:20px;text-align:center;border:1px solid rgba(159,122,234,0.12);">
+                    <div style="font-size:24px;margin-bottom:8px;">⏱️</div>
+                    <div style="color:#718096;font-size:0.85rem;margin-bottom:4px;">课时</div>
+                    <div style="color:#1a365d;font-size:1.05rem;font-weight:600;">48 课时</div>
+                </div>
+                <div style="background:rgba(255,255,255,0.75);backdrop-filter:blur(10px);border-radius:12px;padding:20px;text-align:center;border:1px solid rgba(159,122,234,0.12);">
+                    <div style="font-size:24px;margin-bottom:8px;">🎯</div>
+                    <div style="color:#718096;font-size:0.85rem;margin-bottom:4px;">课程类型</div>
+                    <div style="color:#1a365d;font-size:1.05rem;font-weight:600;">专业方向课</div>
+                </div>
+                <div style="background:rgba(255,255,255,0.75);backdrop-filter:blur(10px);border-radius:12px;padding:20px;text-align:center;border:1px solid rgba(159,122,234,0.12);">
+                    <div style="font-size:24px;margin-bottom:8px;">🔧</div>
+                    <div style="color:#718096;font-size:0.85rem;margin-bottom:4px;">核心工具</div>
+                    <div style="color:#1a365d;font-size:1.05rem;font-weight:600;">Python / Pandas / Excel</div>
+                </div>
+            </div>
+
+            <div class="section-title" style="text-align:center;margin-bottom:28px;">
+                <h2 style="font-size:2rem;background:linear-gradient(135deg,#2d3748,#1a365d,#4299e1,#9f7aea);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent;">📚 课程大纲</h2>
+                <p style="color:#718096;font-size:1rem;">共 8 章 · 行业应用导向</p>
+            </div>
+
+            <div class="chapter-list">
+                <!-- Chapter 1 -->
+                <div class="chapter-item">
+                    <div class="chapter-header">
+                        <div class="chapter-title">
+                            <span class="chapter-number">1</span>
+                            <span class="chapter-name">供应链管理基础</span>
+                        </div>
+                        <span class="chapter-toggle">▼</span>
+                    </div>
+                    <div class="chapter-body">
+                        <div class="chapter-body-inner">
+                            <p>了解供应链的基本概念与组成要素（供应商、制造商、分销商、零售商、终端客户）。认识供应链管理的核心目标：降本增效、提升客户满意度。理解SCOR模型（计划、采购、生产、退货）。</p>
+                            <ul class="chapter-list-items" style="color:#718096;font-size:0.95rem;padding-left:20px;line-height:1.8;margin-top:10px;">
+                                <li>供应链链状结构与网状结构</li>
+                                <li>供应链管理核心目标：QCD（质量、成本、交付）</li>
+                                <li>SCOR模型：Plan / Source / Make / Deliver / Return</li>
+                                <li>牛鞭效应与供应链协调问题</li>
+                                <li>行业案例：Zara快时尚供应链、亚马逊物流体系</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Chapter 2 -->
+                <div class="chapter-item">
+                    <div class="chapter-header">
+                        <div class="chapter-title">
+                            <span class="chapter-number">2</span>
+                            <span class="chapter-name">供应链数据分析基础</span>
+                        </div>
+                        <span class="chapter-toggle">▼</span>
+                    </div>
+                    <div class="chapter-body">
+                        <div class="chapter-body-inner">
+                            <p>学习供应链中的关键数据分析指标。包括：库存周转率、订单履行率、物流成本率、供应商准时交货率、缺货率、客户投诉率等。学习如何从ERP/WMS/TMS系统中提取供应链数据。</p>
+                            <ul class="chapter-list-items" style="color:#718096;font-size:0.95rem;padding-left:20px;line-height:1.8;margin-top:10px;">
+                                <li>库存类指标：库存周转率、呆滞库存率、安全库存量</li>
+                                <li>采购类指标：准时交货率、来料合格率、采购成本率</li>
+                                <li>物流类指标：配送准时率、货损率、运输成本占比</li>
+                                <li>客户类指标：订单满足率、投诉率、退货率</li>
+                                <li>实战：从Excel导出供应链数据，进行关键指标计算</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Chapter 3 -->
+                <div class="chapter-item">
+                    <div class="chapter-header">
+                        <div class="chapter-title">
+                            <span class="chapter-number">3</span>
+                            <span class="chapter-name">需求预测分析</span>
+                        </div>
+                        <span class="chapter-toggle">▼</span>
+                    </div>
+                    <div class="chapter-body">
+                        <div class="chapter-body-inner">
+                            <p>掌握需求预测的基本方法。包括：定性预测法（专家判断、市场调研）和定量预测法（移动平均、指数平滑、ARIMA）。理解预测误差评估方法，降低库存积压与缺货风险。</p>
+                            <ul class="chapter-list-items" style="color:#718096;font-size:0.95rem;padding-left:20px;line-height:1.8;margin-top:10px;">
+                                <li>定性预测：德尔菲法、情景分析法</li>
+                                <li>移动平均法与加权移动平均</li>
+                                <li>一次指数平滑与霍尔特双参数指数平滑</li>
+                                <li>ARIMA模型原理与statsmodels库使用</li>
+                                <li>实战：基于历史销售数据进行SKU级别的需求预测</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Chapter 4 -->
+                <div class="chapter-item">
+                    <div class="chapter-header">
+                        <div class="chapter-title">
+                            <span class="chapter-number">4</span>
+                            <span class="chapter-name">库存优化分析</span>
+                        </div>
+                        <span class="chapter-toggle">▼</span>
+                    </div>
+                    <div class="chapter-body">
+                        <div class="chapter-body-inner">
+                            <p>学习库存管理的基本方法与优化策略。包括：ABC分类管理、安全库存计算（服务水平和库存成本平衡）、经济订货批量（EOQ）模型、库存周转优化。</p>
+                            <ul class="chapter-list-items" style="color:#718096;font-size:0.95rem;padding-left:20px;line-height:1.8;margin-top:10px;">
+                                <li>ABC分类法：按价值/周转将商品分三类管理</li>
+                                <li>安全库存计算：基于服务水平系数和标准差</li>
+                                <li>经济订货批量（EOQ）模型与公式推导</li>
+                                <li>JIT（准时制）与VMI（供应商管理库存）</li>
+                                <li>实战：使用Python计算最优安全库存与订货点</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Chapter 5 -->
+                <div class="chapter-item">
+                    <div class="chapter-header">
+                        <div class="chapter-title">
+                            <span class="chapter-number">5</span>
+                            <span class="chapter-name">采购与供应商分析</span>
+                        </div>
+                        <span class="chapter-toggle">▼</span>
+                    </div>
+                    <div class="chapter-body">
+                        <div class="chapter-body-inner">
+                            <p>运用数据分析方法优化采购决策。包括：供应商绩效评估（价格、质量、交货、服务多维度）、采购成本分析、供应商比价分析、寻源策略优化。</p>
+                            <ul class="chapter-list-items" style="color:#718096;font-size:0.95rem;padding-left:20px;line-height:1.8;margin-top:10px;">
+                                <li>供应商绩效评估指标体系</li>
+                                <li>供应商交付准时率与质量合格率分析</li>
+                                <li>采购价格趋势分析（同比/环比/forecast）</li>
+                                <li>多供应商比价与配额分配优化</li>
+                                <li>实战：供应商绩效评估仪表盘制作</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Chapter 6 -->
+                <div class="chapter-item">
+                    <div class="chapter-header">
+                        <div class="chapter-title">
+                            <span class="chapter-number">6</span>
+                            <span class="chapter-name">物流与配送优化</span>
+                        </div>
+                        <span class="chapter-toggle">▼</span>
+                    </div>
+                    <div class="chapter-body">
+                        <div class="chapter-body-inner">
+                            <p>学习物流数据分析方法。包括：运输路径优化（最短路径问题）、车辆调度优化、配送中心选址分析、仓储空间利用率分析。</p>
+                            <ul class="chapter-list-items" style="color:#718096;font-size:0.95rem;padding-left:20px;line-height:1.8;margin-top:10px;">
+                                <li>物流成本构成分析：运输/仓储/包装/配送</li>
+                                <li>运输时效与成本的关系分析</li>
+                                <li>仓库利用率：库容周转次数、人效/坪效</li>
+                                <li>配送路径优化：贪心算法思路</li>
+                                <li>实战：物流数据仪表盘（Tableau/Power BI）</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Chapter 7 -->
+                <div class="chapter-item">
+                    <div class="chapter-header">
+                        <div class="chapter-title">
+                            <span class="chapter-number">7</span>
+                            <span class="chapter-name">供应链数据可视化</span>
+                        </div>
+                        <span class="chapter-toggle">▼</span>
+                    </div>
+                    <div class="chapter-body">
+                        <div class="chapter-body-inner">
+                            <p>掌握供应链数据分析的可视化呈现方法。包括：供应链全局监控仪表盘、库存健康度看板、采购分析报告、物流跟踪大屏的创建方法与设计规范。</p>
+                            <ul class="chapter-list-items" style="color:#718096;font-size:0.95rem;padding-left:20px;line-height:1.8;margin-top:10px;">
+                                <li>供应链SCOR-KPI体系的可视化映射</li>
+                                <li>库存仪表盘：库龄分析、呆滞预警、库存周转</li>
+                                <li>采购分析报告：供应商份额、价格趋势、节资率</li>
+                                <li>物流跟踪大屏：实时配送状态可视化</li>
+                                <li>实战：用Python/Power BI制作供应链分析报告</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Chapter 8 -->
+                <div class="chapter-item">
+                    <div class="chapter-header">
+                        <div class="chapter-title">
+                            <span class="chapter-number">8</span>
+                            <span class="chapter-name">综合案例：连锁零售供应链分析</span>
+                        </div>
+                        <span class="chapter-toggle">▼</span>
+                    </div>
+                    <div class="chapter-body">
+                        <div class="chapter-body-inner">
+                            <p>以某连锁零售企业真实数据为案例，综合运用供应链分析方法。从数据清洗、库存分析、采购优化、配送效率评估，输出完整的供应链健康度分析报告与改善建议。</p>
+                            <ul class="chapter-list-items" style="color:#718096;font-size:0.95rem;padding-left:20px;line-height:1.8;margin-top:10px;">
+                                <li>案例背景：某连锁便利店（50+门店）的供应链数据</li>
+                                <li>库存分析：周转天数、呆滞库存识别、ABC分类</li>
+                                <li>采购分析：供应商比价、订货频率优化</li>
+                                <li>物流分析：配送时效、车辆满载率</li>
+                                <li>实战项目：连锁零售供应链综合分析报告</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 莫梓祺 · 广东科学技术职业学院 · 商学院 · 商务数据分析与应用专业</p>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <!-- Floating decorative blobs -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const chapterItems = document.querySelectorAll('.chapter-item');
+            chapterItems.forEach(item => {
+                const header = item.querySelector('.chapter-header');
+                header.addEventListener('click', function() {
+                    chapterItems.forEach(otherItem => {
+                        if (otherItem !== item) {
+                            otherItem.classList.remove('active');
+                        }
+                    });
+                    item.classList.toggle('active');
+                });
+            });
+        });
+    </script>
+</body>
+</html>
